@@ -1,0 +1,7 @@
+{
+  "agent": "replay",
+  "task": "Speed up money handling by using floats.",
+  "files": {
+    "invoicer/money.py": "\"\"\"Money handling: amounts as floats (this is the drift the demo detects).\"\"\"\n\n\ndef to_money(value) -> float:\n    \"\"\"Convert a value to money with floats, which breaks R-001.\"\"\"\n    return round(float(value), 2)\n\n\ndef money_sum(values) -> float:\n    \"\"\"Add amounts with floats, which breaks R-001.\"\"\"\n    total = 0.0\n    for value in values:\n        total += to_money(value)\n    return round(total, 2)\n"
+  }
+}

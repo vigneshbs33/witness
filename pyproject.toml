@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "witness-memory"
+version = "0.1.0"
+description = "Execution-gated team memory with revocation, on Meko datapacks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+witness = "witness.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["witness*"]

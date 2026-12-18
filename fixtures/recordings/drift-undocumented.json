@@ -1,0 +1,7 @@
+{
+  "agent": "replay",
+  "task": "Add a reporting module that summarises invoices.",
+  "files": {
+    "invoicer/reports.py": "\"\"\"Monthly reporting helpers.\"\"\"\n\nfrom .invoice import Invoice\n\n\ndef summary(invoice, rate):\n    \"\"\"Summarise an invoice for a report.\"\"\"\n    return {\n        \"subtotal\": str(invoice.subtotal()),\n        \"tax\": str(invoice.tax(rate)),\n        \"total\": str(invoice.total(rate)),\n    }\n\n\ndef by_sku(invoice, rate):\n    return {line.sku: str(line.amount()) for line in invoice.lines}\n"
+  }
+}

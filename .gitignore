@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.witness/config.json
+.witness/local_store.json
+.witness/prompts/
+.witness/mcp.*.json
+.witness/runs/
+/tmp/
